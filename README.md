@@ -1,14 +1,80 @@
-# Hi, I’m Nicolas Medina
+<p align="center">
+  <img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%">
+</p>
 
-[Where Quiet Stars Bloom](https://ryuusei-56b292.gitlab.io/) · [Security research](https://ryuusei-56b292.gitlab.io/observatory/) · [LinkedIn](https://www.linkedin.com/in/nmedina777/)
+<h1 align="center">Nicolas Medina</h1>
+<p align="center"><strong>Cloud &amp; AI Security Engineer</strong></p>
+<p align="center"><em>Engineering trust in intelligent systems.</em></p>
+<p align="center"><a href="https://ryuusei-56b292.gitlab.io/">Portfolio</a> · <a href="https://ryuusei-56b292.gitlab.io/observatory/">Research</a> · <a href="https://www.linkedin.com/in/nmedina777/">LinkedIn</a></p>
 
-## Selected projects
+I build and investigate intelligent systems at the boundaries of identity, autonomy, and trust. My work connects secure cloud architecture, agent authorization, adversarial AI, and resilient software delivery.
 
-- **[Agent tool authorization](https://github.com/SearchJump/agent-tool-authorization)** — A Python service checks which tenant owns a record before an AI agent can read it. [See what happens when access is denied](https://github.com/SearchJump/agent-tool-authorization/blob/main/test_record_service.py).
-- **[Private inference on AWS](https://github.com/SearchJump/aws-genai-security-architecture)** — Trace a request from a private subnet to Amazon Bedrock and see where the network and identity checks happen. [Follow the architecture diagram](https://github.com/SearchJump/aws-genai-security-architecture/blob/main/network-defense.md).
-- **[Cloud incident response](https://github.com/SearchJump/cloud-incident-response)** — In this tabletop, two workloads query the same domain. Compare DNS answers, VPC Flow Logs, and CloudTrail before deciding what to contain. [Inspect the event records](https://github.com/SearchJump/cloud-incident-response/blob/main/events.jsonl).
-- **[EduTrack](https://github.com/SearchJump/EduTrack)** — A school portal with the Lumi assistant and a document-review application. Students at Colegio Nacional Bartolomé Mitre helped shape its design. [Visit the portal](https://ryuusei-56b292.gitlab.io/Edutrack/).
+## Where Ideas Take Form
 
-## Around the garden
+*Ideas become meaningful when they become systems.*
 
-[Journey](https://ryuusei-56b292.gitlab.io/journey/) · [Workshop](https://ryuusei-56b292.gitlab.io/workshop/) · [Observatory](https://ryuusei-56b292.gitlab.io/observatory/) · [Conservatory](https://ryuusei-56b292.gitlab.io/conservatory/) · [Constellations](https://ryuusei-56b292.gitlab.io/constellations/)
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/SearchJump/nemoclaw-biohacking-showcase"><img src="assets/intelligence.jpg" alt="Crystalline intelligence core" width="100%"></a><br><strong>Autonomous Intelligence</strong><br><a href="https://github.com/SearchJump/nemoclaw-biohacking-showcase">NemoClaw Biohacking</a><br><sub>15 specialist agents · bounded autonomy · public architecture showcase</sub></td>
+<td width="50%" align="center"><a href="https://github.com/SearchJump/Securing-GenAI-Workloads"><img src="assets/systems.jpg" alt="Floating crystalline security architecture" width="100%"></a><br><strong>Secure Systems</strong><br><a href="https://github.com/SearchJump/Securing-GenAI-Workloads">Securing GenAI Workloads</a><br><sub>RAG access boundaries · prompt screening · output controls</sub></td>
+</tr>
+</table>
+
+**[EduTrack](https://github.com/SearchJump/EduTrack)** — Educational platform with Lumi, document workflows, and student collaboration. [Explore the portal](https://ryuusei-56b292.gitlab.io/Edutrack/).
+
+**[AI Document Automation](https://github.com/SearchJump/ai-document-automation-system)** — A document-processing workflow connecting extraction, structured records, and reporting.
+
+## The Unseen Architecture
+
+*Trust is built in the places we cannot see.*
+
+<p align="center"><img src="assets/architecture.jpg" alt="Luminous layers of a floating glass architecture" width="100%"></p>
+
+| Domain | Explore the engineering |
+| --- | --- |
+| Agent authorization | [Tenant-scoped tool policy](https://github.com/SearchJump/agent-tool-authorization) · [Integration tests](https://github.com/SearchJump/agent-tool-authorization/blob/main/test_record_service.py) |
+| Cloud security | [AWS GenAI security architecture](https://github.com/SearchJump/aws-genai-security-architecture) · [Private inference design](https://github.com/SearchJump/aws-genai-security-architecture/blob/main/network-defense.md) |
+| Identity | [Federated cloud identity](https://github.com/SearchJump/federated-cloud-identity) |
+| Secure MLOps | [Model release and rollback controls](https://github.com/SearchJump/secure-ml-delivery) |
+| Agentic systems | [Bounded autonomous actions](https://github.com/SearchJump/nemoclaw-biohacking-showcase/blob/main/docs/security.md) |
+| Incident response | [Cloud incident response tabletop](https://github.com/SearchJump/cloud-incident-response) |
+
+## Beyond the Predictable
+
+*Understanding failure is part of designing resilience.*
+
+<p align="center"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense"><img src="assets/adversarial.jpg" alt="Two interconnected golden and violet neural systems" width="100%"></a></p>
+
+**[Adversarial Machine Learning](https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense)** — Model security investigations, attack and defense experiments, and MITRE ATLAS mapping.
+
+**[Enterprise AI Security Playbook](https://github.com/SearchJump/Enterprise-AI-Security-Playbook)** — AI risk management, governance and post-quantum transition planning.
+
+**[Cloud Incident Response](https://github.com/SearchJump/cloud-incident-response)** — Correlating synthetic DNS, network, and identity evidence to support containment decisions.
+
+<details>
+<summary>Engineering principles</summary>
+
+- Intelligence is not authority.
+- Trust must have boundaries.
+- Autonomy requires accountability.
+- Resilience must be designed.
+- Evidence before assumptions.
+
+</details>
+
+## The Architecture of Progress
+
+*Every contribution leaves a trace.*
+
+<p align="center"><a href="https://github.com/SearchJump?tab=repositories"><img src="assets/progress.jpg" alt="A golden central star surrounded by celestial orbits" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SearchJump?tab=repositories">Explore public repositories</a></p>
+
+<p align="center"><img src="assets/moonlit.jpg" alt="Quiet moonlit landscape" width="100%"></p>
+
+## Beyond the Horizon
+
+*Somewhere beyond the known, another question awaits.*
+
+<p align="center"><a href="https://ryuusei-56b292.gitlab.io/"><img src="assets/horizon.jpg" alt="A lantern-lit path toward dawn" width="100%"></a></p>
+<p align="center"><a href="https://ryuusei-56b292.gitlab.io/"><em>Where Quiet Stars Bloom</em></a> · <a href="https://www.linkedin.com/in/nmedina777/">LinkedIn</a></p>
+<p align="center">✦</p>
