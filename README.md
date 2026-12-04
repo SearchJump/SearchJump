@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shield.jpg"><img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shield-panoramic.jpg"><img src="assets/shield-panoramic-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%"></picture>
 </p>
 
 <h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/name-light.svg"><img src="assets/type/name-dark.svg" alt="Nicolas Medina" width="420"></picture></h1>
@@ -16,7 +16,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 <table>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/SearchJump/nemoclaw-biohacking-showcase"><img src="assets/intelligence.jpg" alt="Crystalline intelligence core" width="100%"></a><br><strong>Autonomous Intelligence</strong><br><a href="https://github.com/SearchJump/nemoclaw-biohacking-showcase">NemoClaw Biohacking</a><br><sub>15 specialist agents · bounded autonomy · public architecture showcase</sub></td>
-<td width="50%" align="center"><a href="https://github.com/SearchJump/Securing-GenAI-Workloads"><img src="assets/systems.jpg" alt="Floating crystalline security architecture" width="100%"></a><br><strong>Secure Systems</strong><br><a href="https://github.com/SearchJump/Securing-GenAI-Workloads">Securing GenAI Workloads</a><br><sub>RAG access boundaries · prompt screening · output controls</sub></td>
+<td width="50%" align="center"><a href="https://github.com/SearchJump/Securing-GenAI-Workloads"><img src="assets/systems-card.svg" alt="Floating crystalline security architecture" width="100%"></a><br><strong>Secure Systems</strong><br><a href="https://github.com/SearchJump/Securing-GenAI-Workloads">Securing GenAI Workloads</a><br><sub>RAG access boundaries · prompt screening · output controls</sub></td>
 </tr>
 </table>
 
@@ -28,7 +28,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Trust is built in the places we cannot see.*
 
-<p align="center"><img src="assets/architecture.jpg" alt="Luminous layers of a floating glass architecture" width="100%"></p>
+<p align="center"><img src="assets/architecture-panoramic.jpg" alt="Luminous layers of a floating glass architecture" width="100%"></p>
 
 | Domain | Explore the engineering |
 | --- | --- |
@@ -43,7 +43,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Understanding failure is part of designing resilience.*
 
-<p align="center"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense"><img src="assets/adversarial.jpg" alt="Two interconnected golden and violet neural systems" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense"><img src="assets/adversarial-panoramic.jpg" alt="Two interconnected golden and violet neural systems" width="100%"></a></p>
 
 **[Adversarial Machine Learning](https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense)** — Model security investigations, attack and defense experiments, and MITRE ATLAS mapping.
 
@@ -66,10 +66,10 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Every contribution leaves a trace.*
 
-<p align="center"><a href="https://github.com/SearchJump?tab=repositories"><img src="assets/progress.jpg" alt="A golden central star surrounded by celestial orbits" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SearchJump?tab=repositories"><img src="assets/progress-panoramic.jpg" alt="A golden central star surrounded by celestial orbits" width="100%"></a></p>
 <p align="center"><a href="https://github.com/SearchJump?tab=repositories">Explore public repositories</a></p>
 
-<p align="center"><img src="assets/moonlit.jpg" alt="Quiet moonlit landscape" width="100%"></p>
+<p align="center"><img src="assets/moonlit-transition.svg" alt="Quiet moonlit landscape" width="100%"></p>
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/horizon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/horizon-light.svg"><img src="assets/type/horizon-dark.svg" alt="Beyond the Horizon" width="380"></picture></h2>
 
