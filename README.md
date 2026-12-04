@@ -2,14 +2,14 @@
   <img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%">
 </p>
 
-<h1 align="center">Nicolas Medina</h1>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/name-light.svg"><img src="assets/type/name-dark.svg" alt="Nicolas Medina" width="420"></picture></h1>
 <p align="center"><strong>Cloud &amp; AI Security Engineer</strong></p>
-<p align="center"><em>Engineering trust in intelligent systems.</em></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/motto-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/motto-light.svg"><img src="assets/type/motto-dark.svg" alt="Engineering trust in intelligent systems." width="550"></picture></p>
 <p align="center"><a href="https://ryuusei-56b292.gitlab.io/">Portfolio</a> · <a href="https://ryuusei-56b292.gitlab.io/observatory/">Research</a> · <a href="https://www.linkedin.com/in/nmedina777/">LinkedIn</a></p>
 
 I build and investigate intelligent systems at the boundaries of identity, autonomy, and trust. My work connects secure cloud architecture, agent authorization, adversarial AI, and resilient software delivery.
 
-## Where Ideas Take Form
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/ideas-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/ideas-light.svg"><img src="assets/type/ideas-dark.svg" alt="Where Ideas Take Form" width="420"></picture></h2>
 
 *Ideas become meaningful when they become systems.*
 
@@ -24,7 +24,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 **[AI Document Automation](https://github.com/SearchJump/ai-document-automation-system)** — A document-processing workflow connecting extraction, structured records, and reporting.
 
-## The Unseen Architecture
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/architecture-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/architecture-light.svg"><img src="assets/type/architecture-dark.svg" alt="The Unseen Architecture" width="455"></picture></h2>
 
 *Trust is built in the places we cannot see.*
 
@@ -39,7 +39,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 | Agentic systems | [Bounded autonomous actions](https://github.com/SearchJump/nemoclaw-biohacking-showcase/blob/main/docs/security.md) |
 | Incident response | [Cloud incident response tabletop](https://github.com/SearchJump/cloud-incident-response) |
 
-## Beyond the Predictable
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/predictable-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/predictable-light.svg"><img src="assets/type/predictable-dark.svg" alt="Beyond the Predictable" width="430"></picture></h2>
 
 *Understanding failure is part of designing resilience.*
 
@@ -62,7 +62,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 </details>
 
-## The Architecture of Progress
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/progress-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/progress-light.svg"><img src="assets/type/progress-dark.svg" alt="The Architecture of Progress" width="510"></picture></h2>
 
 *Every contribution leaves a trace.*
 
@@ -71,7 +71,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 <p align="center"><img src="assets/moonlit.jpg" alt="Quiet moonlit landscape" width="100%"></p>
 
-## Beyond the Horizon
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/horizon-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/horizon-light.svg"><img src="assets/type/horizon-dark.svg" alt="Beyond the Horizon" width="380"></picture></h2>
 
 *Somewhere beyond the known, another question awaits.*
 
