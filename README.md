@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shield.jpg"><img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%"></picture>
 </p>
 
 <h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/name-light.svg"><img src="assets/type/name-dark.svg" alt="Nicolas Medina" width="420"></picture></h1>
-<p align="center"><strong>Cloud &amp; AI Security Engineer</strong></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/role-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/role-light.svg"><img src="assets/type/role-dark.svg" alt="Cloud &amp; AI Security Engineer" width="344"></picture></p>
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/motto-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/motto-light.svg"><img src="assets/type/motto-dark.svg" alt="Engineering trust in intelligent systems." width="550"></picture></p>
-<p align="center"><a href="https://ryuusei-56b292.gitlab.io/">Portfolio</a> · <a href="https://ryuusei-56b292.gitlab.io/observatory/">Research</a> · <a href="https://www.linkedin.com/in/nmedina777/">LinkedIn</a></p>
+<p align="center"><a href="https://ryuusei-56b292.gitlab.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/portfolio-light.svg"><img src="assets/type/portfolio-dark.svg" alt="Portfolio" width="84"></picture></a> · <a href="https://ryuusei-56b292.gitlab.io/observatory/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/research-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/research-light.svg"><img src="assets/type/research-dark.svg" alt="Research" width="88"></picture></a> · <a href="https://www.linkedin.com/in/nmedina777/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/linkedin-light.svg"><img src="assets/type/linkedin-dark.svg" alt="LinkedIn" width="84"></picture></a></p>
 
 I build and investigate intelligent systems at the boundaries of identity, autonomy, and trust. My work connects secure cloud architecture, agent authorization, adversarial AI, and resilient software delivery.
 
