@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shield.jpg"><img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="100%"></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/shield.jpg"><img src="assets/shield-fireflies.gif" alt="A still shield of starlight with gently drifting fireflies" width="500"></picture>
 </p>
 
 <h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/name-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/type/name-light.svg"><img src="assets/type/name-dark.svg" alt="Nicolas Medina" width="420"></picture></h1>
@@ -28,7 +28,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Trust is built in the places we cannot see.*
 
-<p align="center"><img src="assets/architecture.jpg" alt="Luminous layers of a floating glass architecture" width="100%"></p>
+<p align="center"><img src="assets/architecture.jpg" alt="Luminous layers of a floating glass architecture" width="440"></p>
 
 | Domain | Explore the engineering |
 | --- | --- |
@@ -43,7 +43,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Understanding failure is part of designing resilience.*
 
-<p align="center"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense"><img src="assets/adversarial.jpg" alt="Two interconnected golden and violet neural systems" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense"><img src="assets/adversarial.jpg" alt="Two interconnected golden and violet neural systems" width="440"></a></p>
 
 **[Adversarial Machine Learning](https://github.com/SearchJump/Adversarial-Machine-Learning-Attack-Defense)** — Model security investigations, attack and defense experiments, and MITRE ATLAS mapping.
 
@@ -66,7 +66,7 @@ I build and investigate intelligent systems at the boundaries of identity, auton
 
 *Every contribution leaves a trace.*
 
-<p align="center"><a href="https://github.com/SearchJump?tab=repositories"><img src="assets/progress.jpg" alt="A golden central star surrounded by celestial orbits" width="100%"></a></p>
+<p align="center"><a href="https://github.com/SearchJump?tab=repositories"><img src="assets/progress.jpg" alt="A golden central star surrounded by celestial orbits" width="440"></a></p>
 <p align="center"><a href="https://github.com/SearchJump?tab=repositories">Explore public repositories</a></p>
 
 <p align="center"><img src="assets/moonlit.jpg" alt="Quiet moonlit landscape" width="100%"></p>
